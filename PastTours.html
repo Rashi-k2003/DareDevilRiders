@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>DareDevilRiders</title>
+    <link rel="stylesheet" href="home.css" />
+</head>
+<style type="text/css">
+    /* Table Container */
+table {
+  width: 90%;
+  margin: 40px auto;
+  border-collapse: collapse;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #ffffff;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* Header Row */
+.space {
+  background: linear-gradient(to right, #2c3e50, #34495e);
+  color: #fff;
+  font-size: 18px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Table Cells */
+th, td {
+  padding: 16px;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+}
+
+/* Hover Effect */
+tr:hover {
+  background-color: #f2f2f2;
+  transition: background-color 0.3s ease;
+}
+
+/* Details Dropdown */
+details summary {
+  cursor: pointer;
+  font-weight: bold;
+  color: #2980b9;
+}
+
+details[open] summary {
+  color: #c0392b;
+}
+
+/* Image Styling */
+td img {
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease;
+}
+
+td img:hover {
+  transform: scale(1.1);
+}
+
+/* Alternating Row Colors */
+tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+/* Responsive Text */
+@media screen and (max-width: 768px) {
+  table, th, td {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  td img {
+    width: 80px;
+  }
+}
+
+
+</style>
+
+<body>
+    <header>
+        <div class="logo-container">
+<img src="Logo.png" style="width:60px; height: 60px;">
+<h2 style="text-align:left ;jutify:left;"  >DareDevilRiders</h2> 
+        
+        </div>
+    <nav>
+
+
+      <a href="home.html">Home</a>
+      
+      <div class="dropdown">
+        <a href="Tours.html">Tours ▾</a>
+        <div class="dropdown-content" >
+          <a href="PastTours.html">Past Tours</a>
+          <a href="FutureTours.html">Future Tours</a>
+        </div>
+      </div>
+
+      
+      <a href="login.html">Login</a>
+      <a href="Registration.html">Registeration</a>
+      <a href="AboutUs.html">About Us</a>
+    </nav>
+</header>
+    
+    <h1 align="center"   style=" color:black;">"Past Tours"</h1>
+
+<table  align="center" border="3px" style="border-color: black; padding:2px; " >
+ <tr class="space" >
+        <th>Tour Name</th>
+        <th>Tour Date</th>
+        <th>Tour Location</th>
+        <th>Tour Itinerary</th>        
+        <th>Best Image</th>
+        </tr>
+
+        <tr>
+            <td>Mountain Madness</td>
+            <td>2023-04-15</td>
+            <td>Leh-Ladakh</td>
+            <td>
+        <details>
+<summary>View Itinerary</summary>
+Day 1: Arrival
+<br>
+Day 2: Ride Begins
+<br>
+Day 3: Campfire Night
+                </details>
+            </td>
+<td>  <img src="leh-ladakh.jpg" alt="Leh" width="100"> </td>
+        </tr>
+
+<tr>
+    <td>Kullu Manali</td>          <td>2024-10-20</td>
+    <td>Manali</td>
+    <td>
+        <details>
+<summary>View Itinerary</summary>
+Day 1: Arrival
+<br>
+Day 2: Snow Point
+<br>
+Day 3: Hadimba Temple
+                </details>
+            </td>
+<td>  <img src="kullu.jpg" alt="Leh" width="100"> </td>
+        </tr>
+
+
+<tr>
+    <td>Taj Mahal</td>          
+    <td>2024-05-05</td>
+    <td>Agra,Uttar Pradesh</td>
+    <td>
+        <details>
+<summary>View Itinerary</summary>
+Day 1: Arrival
+<br>
+Day 2: Jahangir Palace
+<br>
+Day 3: Tomb of Akbar
+                </details>
+            </td>
+<td>  <img src="taj.jpg" alt="Leh" width="100"> </td>
+        </tr>
+
+
+<tr>
+    <td>Edava Beach</td>          <td>2023-04-23</td>
+    <td>Kerala</td>
+    <td>
+        <details>
+<summary>View Itinerary</summary>
+Day 1: Arrival
+<br>
+Day 2: Eravikulam National Park
+<br>
+Day 3: Valara Waterfalls
+                </details>
+            </td>
+<td>  <img src="Edava.jpg" alt="Leh" width="100"> </td>
+        </tr>
+
+
+<tr>
+    <td>Pawna Lake</td>          
+    <td>2023-02-15</td>
+    <td>Lonavala</td>
+    <td>
+        <details>
+<summary>View Itinerary</summary>
+Day 1: Arrival
+<br>
+Day 2: Kune waterfall
+<br>
+Day 3: Tiger's leap
+                </details>
+            </td>
+<td>  <img src="lake.jpg" alt="Leh" width="100"> </td>
+        </tr>
+
+    </table>
+
+<br>
+    <footer>
+    <p>DareDevilRiders: Developed by Rashi Kale</p>
+  </footer>
+</body>
+</html>

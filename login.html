@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Login- DareDevilRiders</title>
+    <link rel="stylesheet" href="home.css" />
+</head>
+<style type="text/css">
+  .container1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-top: 80px;
+  padding-bottom: 80px;
+  background-color: #eaeaea;
+}
+
+.form-box {
+  background: white;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  width: 320px;
+  animation: fadeIn 1s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+h2 {
+  
+  margin: 0;
+  text-align: left;
+  
+}
+
+.input-group {
+  margin-bottom: 15px;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 600;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  transition: border-color 0.3s;
+}
+
+input:focus {
+  border-color: #ff6b6b;
+  outline: none;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  background-color: #ff6b6b;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #e85c5c;
+}
+
+.signup-link {
+  margin-top: 15px;
+  font-size: 14px;
+  text-align: center;
+}
+
+.signup-link a {
+  color: #ff6b6b;
+  text-decoration: none;
+}
+
+</style>
+
+<body >
+
+ <header>
+ 	<div class="logo-container">
+<img src="Logo.png" style="width:60px; height: 60px;">
+<h2 style="text-align:left ;jutify:left;"  >DareDevilRiders</h2> 
+        
+        </div>
+        
+    <nav>
+
+
+      <a href="home.html">Home</a>
+      
+      <div class="dropdown">
+        <a href="Tours.html">Tours ▾</a>
+        <div class="dropdown-content">
+          <a href="PastTours.html">Past Tours</a>
+          <a href="FutureTours.html">Future Tours</a>
+        </div>
+      </div>
+
+      
+      <a href="login.html">Login</a>
+      <a href="Registration.html">Registeration</a>
+      <a href="AboutUs.html">About Us</a>
+    </nav>
+</header>
+	
+<br>
+<br>
+	
+<div class="container1">
+    <div class="form-box">
+      <h2 align="center">Login</h2>
+      <br>
+      <form id="loginForm">
+        <div class="input-group">
+          <label for="email">Username</label>
+          <input type="email" id="email" placeholder="Enter your email" required>
+        </div>
+        <div class="input-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" placeholder="Enter your password" required>
+        </div>
+        <button type="submit">Login</button>
+        <p class="signup-link">Don’t have an account? <a href="#">Sign up</a></p>
+      </form>
+    </div>
+  </div>
+
+<br>
+<br>
+<footer>
+    <p>Developed By: DareDevilRiders Team</p>
+  </footer>
+</body>
+</html>

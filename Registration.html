@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Register- DareDevilRiders</title>
+    <link rel="stylesheet" href="home.css" />
+
+<script>
+    function showAlert() {
+      alert("Data has been added!");
+    }
+  </script>
+
+    
+
+</head>
+<style type="text/css">.container {
+            background-color:lightgrey;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+            width: 100%;
+            max-width: 400px;
+            animation: fadeIn 1s ease;
+            margin-left: 500px;
+
+        }
+
+        @keyframes fadeIn {
+            from {opacity: 0; transform: translateY(-20px);}
+            to {opacity: 1; transform: translateY(0);}
+        }
+
+        .container h2 {
+            text-align: center;
+            margin-bottom: 25px;
+            font-weight: normal;
+            color: Black;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            color: black;
+        }
+
+        .form-group input {
+            width: 100%;
+            padding: 12px 15px;
+            border: none;
+            border-radius: 5px;
+            background-color:white;
+            color: #fff;
+            transition: background-color 0.3s;
+        }
+
+        .form-group input:focus {
+            background-color: #3d3d3d;
+            outline: none;
+        }
+        .Gender
+        {
+          text-align: left;
+        }
+
+        .btn {
+            width: 100%;
+            padding: 14px;
+            background-color:black;
+            border: none;
+            border-radius: 5px;
+            color: #fff;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #3700b3;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 15px;
+            font-size: 0.9rem;
+            color:black;
+        }
+
+        .footer a {
+            color: #6200ea;
+            text-decoration: none;
+        }
+
+        .footer a:hover {
+            text-decoration: underline;
+          }
+</style>
+<body>
+    <header>
+    <div class="logo-container">
+<img src="Logo.png" style="width:60px; height: 60px;">
+<h2 style="text-align:left ;jutify:left;"  >DareDevilRiders</h2> 
+        
+        </div>
+
+    <nav>
+
+
+      <a href="home.html">Home</a>
+      
+      <div class="dropdown">
+        <a href="Tours.html">Tours ▾</a>
+        <div class="dropdown-content">
+          <a href="PastTours.html">Past Tours</a>
+          <a href="FutureTours.html">Future Tours</a>
+        </div>
+      </div>
+
+      
+      <a href="login.html">Login</a>
+      <a href="Registration.html">Registeration</a>
+      <a href="AboutUs.html">About Us</a>
+    </nav>
+</header>
+    
+    <br>
+
+<div class="container">
+        <h2>Create Account</h2>
+        <form>
+            <div class="form-group">
+                <label for="username">Username</label>
+                <input type="text" id="username" name="username" placeholder="Enter username" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Password</label>
+                <input type="email" id="email" name="email" placeholder="Enter email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="password">Phone</label>
+                <input type="password" id="password" name="password" placeholder="Enter password" required>
+            </div>
+
+            <div class="form-group">
+                <label for="confirm">Email</label>
+                <input type="password" id="confirm" name="confirm" placeholder="Enter Email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="confirm">Address</label>
+                <input type="password" id="confirm" name="confirm" placeholder="Enter Address" required>
+            </div>
+
+            <div>
+                <label>DOB:</label><input type="date"><br>
+            </div>
+<br>
+            <div class="Gender">
+               <label>Gender:</label>
+               <input type="radio" name="gender"> Male
+               <input type="radio" name="gender"> Female
+
+            </div>
+            <br>
+
+
+            <button type="submit" class="btn">Sign Up</button>
+        </form>
+
+        <div class="footer">
+            Already have an account? <a href="login.html    ">Login</a>
+        </div>
+    </div>
+
+<br>
+
+    <footer>
+    <p>DareDevilRiders: Developed by Rashi Kale</p>
+  </footer>
+</body>
+</html>
